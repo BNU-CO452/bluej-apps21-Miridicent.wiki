@@ -76,10 +76,11 @@ This is produced using the BlueJ extension called UML Class Icons just to show t
     
 [How to Install BlueJ Extensions ](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)
 
-## Example Evaluation
-*Usually completed by the student*
+Evaluation 
 1. A course does not contain a list of students
 2. Course can only access a single Module
 3. There is no user interface and the program can only be used in BlueJ
-4. There is no connection between a Student and a Module
+4. there is no direct connection between student and module 
 5. No information can be stored on a students grades or marks
+6 there us currently no way to switch courses if the student desires to of if there was a mistake in enrolment
+7. same as above but for both course and module  
