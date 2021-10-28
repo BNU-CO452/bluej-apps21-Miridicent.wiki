@@ -95,8 +95,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. the process of implementing students is tedious 
+2. Isn't automated 
+3. can't switch modules or courses once enrolled  
+4. can't switch modules if a mistake was made 
+5. holds exact mark put not percentage 
