@@ -62,6 +62,8 @@ The following tests should be carried out first without any coding:-
 9. Print out the Transcript.
 
 ![Grades test stage 1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests01.png)
+
+[Test stage 1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests01.txt)
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
@@ -80,9 +82,10 @@ The tests can be completed using the BlueJ object-bench and some test code.  The
 The text file should be stored in the repository, and a link to that file added here.
 
 <em>To be added by the student</em>
-
-[Link to the Terminal Window Tests Stage 1]()     
-[Link to the Terminal Window Tests Stage 2]()
+![Test stage 2-1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests02-1.PNG)
+![Test stage 2-2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests02-2.PNG)
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests01.txt)     
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests02.txt)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
