@@ -108,4 +108,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. Isn't automated 
 3. can't switch modules or courses once enrolled  
 4. can't switch modules if a mistake was made 
-5. holds exact mark put not percentage 
+5. If a module is failed, the overall grade is still shown
