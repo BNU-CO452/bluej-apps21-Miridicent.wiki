@@ -78,14 +78,23 @@ Code needs to be added to:-
 7. Calculate an average mark and grade for the Student's course.
 8. Print out the average mark and grade in the Student transcript.
 
-The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
-The text file should be stored in the repository, and a link to that file added here.
-
 <em>To be added by the student</em>
 ![Test stage 2-1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests02-1.PNG)
 ![Test stage 2-2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests02-2.PNG)
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests01.txt)     
 [Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/Tests02.txt)
+
+## Data Validation Testing
+
+1. Test that a mark of less than 40 results in a Fail grade and no overall course grade.
+2. Test what happens if a mark is set over 100 and less than zero.
+3. Test what happens if a 5th module is added.
+
+![Test stage Ex](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/TestsEx.PNG)
+[Test stage Ex](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app212-grades/tests/TestsEx.txt)
+
+The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
+The text file should be stored in the repository, and a link to that file added here.
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
