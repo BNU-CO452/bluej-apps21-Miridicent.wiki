@@ -48,7 +48,6 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
 ![Product Tests](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests01.PNG)
 [Test Stage 1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests01.txt)
 
