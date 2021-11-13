@@ -73,7 +73,6 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
 1. There is no UI for the program meaning people have to know java to understand what's happening 
 2. There isn't any sort if description for the products only the name
