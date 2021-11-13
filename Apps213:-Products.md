@@ -65,19 +65,18 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
-
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+![Tests02-1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests02-1.PNG)
+![Tests02-2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests02-2.PNG)
+[Test Stage 2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests02.txt)
+   
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. There is no UI for the program meaning people have to know java to understand what's happening 
+2. There isn't any sort if description for the products only the name
+3. It would be useful if the user could see how popular a certain product is so they could make sure to buy more of it than other products  
+4. Cost of the products aren't shown, who knows how much there spending on this stuff 
+5. Perhaps it could be improved with some kind of stockpile functionality, which would allow the user to store products rather than have them right there for sale straight away. this way the user could buy a product while it's cheap and then sell for higher later when that product is more in demand  
