@@ -68,6 +68,9 @@ Test stage 2 of your app by:-
 ![Tests02-1](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests02-1.PNG)
 ![Tests02-2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests02-2.PNG)
 [Test Stage 2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/Tests02.txt)
+
+![TestAdv](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/TestsAdv.PNG)
+[Test Advance Rec](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app213-products/tests/TestsAdv.txt)
    
 
 ## Evaluation
