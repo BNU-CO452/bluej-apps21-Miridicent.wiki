@@ -72,7 +72,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app214-stock/tests/App214_%20Stocks.jpg)   
 ## Testing
 
 ### Black Box Testing (10 marks)
@@ -94,14 +94,15 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+![Tests1-6.png](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app214-stock/tests/Test1-6.PNG)
+[Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app214-stock/tests/Test1-6.txt)  
+![Tests1-6.png](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app214-stock/tests/Test7-11.PNG) 
+[Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app214-stock/tests/Test7-11.txt)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. It could use a save stock function to save each users stock rather than having to hard code it in for every user
+2. It could use popularity statistics to show which products are the most popular and thus inform the user to stock more of them 
+3. As mentioned before a stockpile function to keep products in reserve would no doubt be incredibly helpful
+4. Only one thing can be added or removed at a time, this could benefit from a function that allows you to add or remove multiple products at the same time 
+5. If the quit function is used at any time that isn't the menu then an error will occur, if people are in a hurry then they may want to be able to quit off at anytime without causing the program to crash
