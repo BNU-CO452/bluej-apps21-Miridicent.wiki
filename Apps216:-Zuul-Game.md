@@ -24,10 +24,10 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
-1. Add a Player object with status including 2 attributes such as location and score.
-2. A set of Items that the player can pick up and use (minimum of 4)
+1. Add a single Mage object with status including 2 attributes such as location and score. (They are the only character)
+2. A set of tools that the player can pick up and use (minimum of 4)
 3. A Map object that contains a set of at least 8 interconnected locations
-4. An increased set of recognised commands (minimum of 2 additional commands)
+4. An increased set of recognised commands including take, go and cast (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
 6. a set of spells the player can use (minimum of 4)
 
