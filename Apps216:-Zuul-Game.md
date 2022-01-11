@@ -29,7 +29,7 @@ The game prototype must include the following new features:-
 3. A Map object that contains a set of at least 8 interconnected locations
 4. An increased set of recognised commands including take, go and cast (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
-6. a set of spells the player can use (minimum of 4)
+6. a set of spells the player can use (minimum of 2)
 
 Students can work in teams of 2 for this application.
 
