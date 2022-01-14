@@ -78,6 +78,8 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 18 | cast Ragnarok | "cast Ragnarok" | opens central door |  | | 
 | 19 | cast Nhilo | "cast Nhilo" | defeats wizard |  | |
 | 20 | quit game | "quit" | exits game |  | |
+
+
 ![Tests 1 - 10](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/tests%201-10%20no1.PNG)
 ![Tests 1 - 10 no 2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/tests%201-10%20no2.PNG) 
 [Tests 1-10](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Tests%201-10.txt)    
