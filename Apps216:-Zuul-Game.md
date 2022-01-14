@@ -42,7 +42,7 @@ Students can work in teams of 2 for this application.
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Zuule%20user%20case%20diagram.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Zuule%20user%20case%20diagram%20-%20Copy.jpg)  
 
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
