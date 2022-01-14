@@ -58,9 +58,26 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | East from Entrance  | "Go South" from valley | Enter Slit |  | |    
-| 02 | North from Chamber | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | East from Entrance  | "Go East" from Entrance | Enter Slit |  | |    
+| 02 | North from Chamber | "Go North" from Chamber | Enter Hallway1 |  | |    
+| 03 | Wrong Direction | "Go Home" from anywhere | Go where? message |  | |
+| 04 | South from Chamber| "Go South" from Chamber | Enter Hallway2 |  | |
+| 05 | East from Hallway 1 | "Go west" from Hallway1 | Enter Study |  | |
+| 06 | West from Hallway 1 | "Go east" from Hallway1 | Enter Magic Lab |  | |
+| 07 | South from Hallway 1 | "Go south" from Hallway1 | Enter Chamber |  | |
+| 08 | West from Hallway 2 | "Go west" from Hallway2 | Enter Kitchen |  | |
+| 09 | East from Hallway 2 | "Go east" from Hallway2 | Enter Dining Room |  | |
+| 10 | North from Hallway 2 | "Go north" from Hallway2 | Enter Chamber |  | |
+| 11 | West from Chamber | "Go west" from Chamber | Enter Entrance |  | |
+| 12 | help command | "help" from anywhere | display help |  | |
+| 13 | Bag command | "bag" from anywhere | show Inventory |  | |
+| 14 | take Spell1 | "take spell1" | take spell1 |  | |
+| 15 | take Spell2 | "take spell2" | take spell2 |  | | 
+| 16 | take Spell3 | "take spell3" | take spell3 |  | | 
+| 17 | take Spell4 | "take spell4" | take spell4 |  | |
+| 18 | cast Ragnarok | "cast Ragnarok" | opens central door |  | | 
+| 19 | cast Nhilo | "cast Nhilo" | defeats wizard |  | |
+| 20 | quit game | "quit" | exits game |  | |     
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
