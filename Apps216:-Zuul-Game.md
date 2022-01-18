@@ -100,20 +100,20 @@ These walkthroughs should include*
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
-1: The exits on the locations not working 
-2: The take command not working due to how the casing worked
-3: The cast command not working due to how the casing worked
-4: Locations not being created
-5: Parsing issues with bringing variables and methods over between classes 
-6: The Text being to long to fit on the screen 
-7: Not showing the inventory in a list
-8: Not causing a game over when health hits 0
-9: The door in the chamber not opening when the spell is cast 
-10: the game not ending when it is won  
+1. The exits on the locations not working 
+2. The take command not working due to how the casing worked
+3. The cast command not working due to how the casing worked
+4. Locations not being created
+5. Parsing issues with bringing variables and methods over between classes 
+6. The Text being to long to fit on the screen 
+7. Not showing the inventory in a list
+8. Not causing a game over when health hits 0
+9. The door in the chamber not opening when the spell is cast 
+10. the game not ending when it is won  
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
-1: add some sort of score 
-2: add a way to lose life other than getting the spell wrong 
-3: add more to the mystery of the tower 
-4: allow the player to name them self 
-5: some kind of magic battle system 
+1. add some sort of score 
+2. add a way to lose life other than getting the spell wrong 
+3. add more to the mystery of the tower I. E. have more story 
+4. allow the player to name them self 
+5. some kind of magic battle system 
