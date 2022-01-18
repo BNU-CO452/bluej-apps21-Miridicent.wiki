@@ -24,7 +24,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
-1. Add a single Mage object with status including 2 attributes such as location and score. (They are the only character)
+1. Add a single Mage object with status including 2 attributes such as location and health. (They are the only character)
 2. A set of tools that the player can pick up and use (minimum of 4)
 3. A Map object that contains a set of at least 8 interconnected locations
 4. An increased set of recognised commands including take, go and cast (minimum of 2 additional commands)
@@ -100,6 +100,20 @@ These walkthroughs should include*
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
-
+1: The exits on the locations not working 
+2: The take command not working due to how the casing worked
+3: The cast command not working due to how the casing worked
+4: Locations not being created
+5: Parsing issues with bringing variables and methods over between classes 
+6: The Text being to long to fit on the screen 
+7: Not showing the inventory in a list
+8: Not causing a game over when health hits 0
+9: The door in the chamber not opening when the spell is cast 
+10: the game not ending when it is won  
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+1: add some sort of score 
+2: add a way to lose life other than getting the spell wrong 
+3: add more to the mystery of the tower 
+4: allow the player to name them self 
+5: some kind of magic battle system 
