@@ -71,10 +71,10 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 11 | West from Chamber | "Go west" from Chamber | Enter Entrance |  | |
 | 12 | help command | "help" from anywhere | display help |  | |
 | 13 | Bag command | "bag" from anywhere | show Inventory |  | |
-| 14 | take Spell1 | "take spell1" | take spell1 |  | |
-| 15 | take Spell2 | "take spell2" | take spell2 |  | | 
-| 16 | take Spell3 | "take spell3" | take spell3 |  | | 
-| 17 | take Spell4 | "take spell4" | take spell4 |  | |
+| 14 | take notebook | "take notebook" | obtain notebook |  | |
+| 15 | take Textbook | "take textbook" | obtain textbook |  | | 
+| 16 | take Cookbook | "take cookbook" | obtain cookbook |  | | 
+| 17 | take Storybook | "take storybook" | obtain storybook |  | |
 | 18 | cast Ragnarok | "cast Ragnarok" | opens central door |  | | 
 | 19 | cast Nhilo | "cast Nhilo" | defeats wizard |  | |
 | 20 | quit game | "quit" | exits game |  | |
