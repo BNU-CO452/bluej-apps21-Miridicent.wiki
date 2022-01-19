@@ -69,20 +69,24 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 09 | East from Hallway 2 | "Go east" from Hallway2 | Enter Dining Room | Entered Dining Room | |
 | 10 | North from Hallway 2 | "Go north" from Hallway2 | Enter Chamber | Entered Chamber | |
 | 11 | West from Chamber | "Go west" from Chamber | Enter Entrance |  | |
-| 12 | help command | "help" from anywhere | display help |  | |
-| 13 | Bag command | "bag" from anywhere | show Inventory |  | |
-| 14 | take notebook | "take notebook" | obtain notebook |  | |
-| 15 | take Textbook | "take textbook" | obtain textbook |  | | 
-| 16 | take Cookbook | "take cookbook" | obtain cookbook |  | | 
-| 17 | take Storybook | "take storybook" | obtain storybook |  | |
-| 18 | cast Ragnarok | "cast Ragnarok" | opens central door |  | | 
-| 19 | cast Nhilo | "cast Nhilo" | defeats wizard |  | |
-| 20 | quit game | "quit" | exits game |  | |
+| 12 | help command | "help" from anywhere | display help | displayed help | |
+| 13 | Bag command | "bag" from anywhere | show Inventory | showed inventory | |
+| 14 | take notebook | "take notebook" | obtain notebook | got notebook | |
+| 15 | take Textbook | "take textbook" | obtain textbook | got textbook | | 
+| 16 | take Cookbook | "take cookbook" | obtain cookbook | got cookbook | | 
+| 17 | take Storybook | "take storybook" | obtain storybook | storybook | |
+| 18 | cast Ragnarok | "cast Ragnarok" | opens central door | central door opened | | 
+| 19 | cast Nhilo | "cast Nhilo" | defeats wizard | wizard defeated | |
+| 20 | quit game | "quit" | exits game | exited game | |
 
 
 ![Tests 1 - 10](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/tests%201-10%20no1.PNG)
 ![Tests 1 - 10 no 2](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/tests%201-10%20no2.PNG) 
-[Tests 1-10](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Tests%201-10.txt)    
+[Tests 1-10](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Tests%201-10.txt)
+
+![Tests 11 - 20](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/tests%2011-20%20no1.PNG) 
+![Tests 11 - 20](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/tests%2011-20%20no2.PNG)
+[Tests 11 - 20](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Tests%2011-20.txt)   
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
@@ -96,7 +100,12 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%201.PNG)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%202.PNG)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%203.PNG)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%204.PNG)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%205.PNG)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%206.PNG)
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
