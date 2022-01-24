@@ -107,6 +107,9 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%205.PNG)
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/Walkthrough%206.PNG)
 
+Losing 
+![Lose](https://github.com/BNU-CO452/bluej-apps21-Miridicent/blob/master/app216-zuul/Images/lose.PNG)
+
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
 1. The exits on the locations not working 
